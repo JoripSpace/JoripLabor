@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
+  "template_id": "template_bcfc07761a72fb3b325618e8",
   "slug": "jorip-labor",
-  "name": "조립노무사",
+  "name": "노무사사무소 Jorip",
   "version": "1.0.0",
-  "description": "노무사사무소 홈페이지 템플릿입니다. 방문자가 출퇴근 시각을 움직여 하루 임금과 연장, 야간 가산을 계산하고, 신청 기한을 확인한 뒤 상담을 신청할 수 있습니다.",
-  "category": "general",
+  "description": "노무사사무소를 위한 홈페이지 템플릿입니다. 방문자가 출퇴근 시각을 움직여 하루 임금과 연장, 야간 가산을 계산하고 신청 기한을 확인한 뒤 상담을 신청하게 하세요.",
+  "category": "business",
   "source_root": ".",
   "default_ref": "main",
   "manifest_path": "joripspace-template.json"
