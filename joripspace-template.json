@@ -5,7 +5,7 @@
   "name": "노무사사무소 Jorip",
   "version": "1.1.0",
   "description": "노무사사무소를 위한 홈페이지 템플릿입니다. 24시간 시계를 돌리면 하늘이 바뀌고 하루 임금과 연장, 야간 가산이 바로 계산됩니다. 신청 기한을 확인한 뒤 상담을 신청하게 하세요.",
-  "category": "professional",
+  "category": "business",
   "source_root": ".",
   "default_ref": "main",
   "manifest_path": "joripspace-template.json"
